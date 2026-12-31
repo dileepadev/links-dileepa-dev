@@ -22,9 +22,11 @@ const ogImage = new URL("/og.png", site).href;
 
 // Everything but the mailto entry counts as a social/reference profile of
 // the same person - Person.sameAs, matching the shape dileepa-dev builds.
+// `links.json` is a list of groups, each holding its own links.
 const sameAs = links
-  .filter((l) => l.url && !l.url.startsWith("mailto:"))
-  .map((l) => l.url);
+  .flatMap((group) => group.links)
+  .map((link) => link.url)
+  .filter((url) => !url.startsWith("mailto:"));
 
 // Match the main site: the displayed version links to that version's release.
 // A deployment can lead or trail GitHub's latest release, so keep them paired.
