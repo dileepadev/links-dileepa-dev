@@ -13,6 +13,23 @@ Changes are organized into the following categories:
 
 Unreleased changes go here.
 
+## [v2.1.1] - 2026-12-31
+
+> [!NOTE]
+> The page looks the same. See
+> [issue #9](https://github.com/dileepadev/links-dileepa-dev/issues/9).
+
+### Fixed
+
+- The structured data lists the profile links again. `sameAs` was empty, because the layout read the
+  link groups as if they were links.
+
+### Security
+
+- Astro 7.2.10 → 7.5.5 and Vite 8.4.6, with the affected transitive packages. Seven reports remain,
+  in Astro's SVG optimiser and the Tailwind typography plugin. Both run only at build time, on this
+  repository's own files, and neither has a compatible fix yet.
+
 ## [v2.1.0] - 2026-11-02
 
 ### Added
@@ -149,6 +166,7 @@ Unreleased changes go here.
 <!-- v0.0.1 -->
 
 [Unreleased]: https://github.com/dileepadev/links-dileepa-dev/branches
+[v2.1.1]: https://github.com/dileepadev/links-dileepa-dev/releases/tag/v2.1.1
 [v2.1.0]: https://github.com/dileepadev/links-dileepa-dev/releases/tag/v2.1.0
 [v2.0.0]: https://github.com/dileepadev/links-dileepa-dev/releases/tag/v2.0.0
 [v1.0.0]: https://github.com/dileepadev/links-dileepa-dev/releases/tag/v1.0.0
