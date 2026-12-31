@@ -11,7 +11,7 @@ Changes are organized into the following categories:
 
 ## [Unreleased]
 
-Unreleased changes go here.
+- Changes for the next release are available in development branches.
 
 ## [v2.1.1] - 2026-12-31
 
@@ -19,27 +19,27 @@ Unreleased changes go here.
 > The page looks the same. See
 > [issue #9](https://github.com/dileepadev/links-dileepa-dev/issues/9).
 
-### Fixed
-
-- The structured data lists the profile links again. `sameAs` was empty, because the layout read the
-  link groups as if they were links.
-
-### Security
+### Changed - v2.1.1
 
 - Astro 7.2.10 → 7.5.5 and Vite 8.4.6, with the affected transitive packages. Seven reports remain,
   in Astro's SVG optimiser and the Tailwind typography plugin. Both run only at build time, on this
   repository's own files, and neither has a compatible fix yet.
 
+### Fixed - v2.1.1
+
+- The structured data lists the profile links again. `sameAs` was empty, because the layout read the
+  link groups as if they were links.
+
 ## [v2.1.0] - 2026-11-02
 
-### Added
+### Added - v2.1.0
 
 - Floating back-to-top button with the main site's reading-progress ring,
   responsive sizing, keyboard focus and reduced-motion support.
 - QR preview zoom controls from 50% up to the largest size that fits the window, opening at up to 520px so a shared code reads across a room, with a percentage readout
   and keyboard focus kept inside the dialog. The code is never cut off or scrolled.
 
-### Changed
+### Changed - v2.1.0
 
 - Match the main site's copy behaviour: two-second success tick on the pressed
   button, polite screen-reader confirmation, fallback copying and failure-only toast.
@@ -161,12 +161,13 @@ Unreleased changes go here.
 <!-- e.g., -->
 <!-- Unreleased -->
 <!-- v2.0.0 -->
-<!-- v1.1.0 -->
+<!-- v2.1.1 -->
+<!-- v2.1.0 -->
 <!-- v1.0.0 -->
 <!-- v0.0.1 -->
 
 [Unreleased]: https://github.com/dileepadev/links-dileepa-dev/branches
-[v2.1.1]: https://github.com/dileepadev/links-dileepa-dev/releases/tag/v2.1.1
-[v2.1.0]: https://github.com/dileepadev/links-dileepa-dev/releases/tag/v2.1.0
-[v2.0.0]: https://github.com/dileepadev/links-dileepa-dev/releases/tag/v2.0.0
 [v1.0.0]: https://github.com/dileepadev/links-dileepa-dev/releases/tag/v1.0.0
+[v2.0.0]: https://github.com/dileepadev/links-dileepa-dev/releases/tag/v2.0.0
+[v2.1.0]: https://github.com/dileepadev/links-dileepa-dev/releases/tag/v2.1.0
+[v2.1.1]: https://github.com/dileepadev/links-dileepa-dev/releases/tag/v2.1.1
